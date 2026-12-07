@@ -1,0 +1,14 @@
+---
+layout: null
+---
+# Martechzy Blog
+
+> Practical notes on lifecycle marketing, CRM and Braze, written by the Martechzy team. Martechzy is a CRM and lifecycle marketing consultancy (https://martechzy.com).
+
+## Posts
+{% for p in site.posts %}- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endfor %}
+## Links
+- [Sitemap](https://blog.martechzy.com/sitemap.xml)
+- [Feed](https://blog.martechzy.com/feed.xml)
+- [Contact](https://martechzy.com/contact)
