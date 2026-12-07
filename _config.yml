@@ -6,7 +6,6 @@ main_site: "https://martechzy.com"
 timezone: Asia/Kolkata
 future: false
 permalink: /:year/:month/:slug/
-paginate: 0
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
