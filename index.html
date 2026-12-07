@@ -2,10 +2,6 @@
 layout: default
 title: Blog
 ---
-<section class="hero">
-  <h1>The Martechzy Blog</h1>
-  <p>Practical notes on lifecycle marketing, CRM and Braze from the Martechzy team.</p>
-</section>
 <section class="cards">
 {% for post in site.posts %}
   <a class="card" href="{{ post.url | relative_url }}">
@@ -15,6 +11,6 @@ title: Blog
     <span class="meta">{{ post.date | date: "%B %-d, %Y" }}</span>
   </a>
 {% else %}
-  <p>First posts are coming soon.</p>
+  <p class="soon">First posts are coming soon.</p>
 {% endfor %}
 </section>
