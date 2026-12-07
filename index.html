@@ -1,0 +1,20 @@
+---
+layout: default
+title: Blog
+---
+<section class="hero">
+  <h1>The Martechzy Blog</h1>
+  <p>Practical notes on lifecycle marketing, CRM and Braze from the Martechzy team.</p>
+</section>
+<section class="cards">
+{% for post in site.posts %}
+  <a class="card" href="{{ post.url | relative_url }}">
+    <span class="eyebrow">{{ post.category }}</span>
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.excerpt_text }}</p>
+    <span class="meta">{{ post.date | date: "%B %-d, %Y" }}</span>
+  </a>
+{% else %}
+  <p>First posts are coming soon.</p>
+{% endfor %}
+</section>

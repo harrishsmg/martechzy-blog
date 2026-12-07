@@ -1,0 +1,20 @@
+title: Martechzy Blog
+description: Lifecycle marketing, CRM and Braze insights from the Martechzy team.
+url: "https://blog.martechzy.com"
+baseurl: ""
+main_site: "https://martechzy.com"
+timezone: Asia/Kolkata
+future: false
+permalink: /:year/:month/:slug/
+paginate: 0
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Martechzy team
