@@ -19,10 +19,10 @@
 <meta property="article:author" content="Martechzy team">
 <meta property="article:section" content="{{ page.category | escape }}">
 <script type="application/ld+json">
-{{ { "@context": "https://schema.org", "@type": "Article", "headline": page.title, "description": pdesc | strip, "datePublished": page.date | date_to_xmlschema, "dateModified": page.date | date_to_xmlschema, "mainEntityOfPage": canon, "url": canon, "articleSection": page.category, "inLanguage": "en", "image": "https://blog.martechzy.com/assets/img/logo-mark.png", "author": { "@type": "Organization", "name": "Martechzy team", "url": "https://martechzy.com" }, "publisher": { "@type": "Organization", "name": "Martechzy", "url": "https://martechzy.com", "logo": { "@type": "ImageObject", "url": "https://blog.martechzy.com/assets/img/logo-mark.png" } } } | jsonify }}
+{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ pdesc | strip | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.date | date_to_xmlschema }}","mainEntityOfPage":{{ canon | jsonify }},"url":{{ canon | jsonify }},"articleSection":{{ page.category | jsonify }},"inLanguage":"en","image":"https://blog.martechzy.com/assets/img/logo-mark.png","author":{"@type":"Organization","name":"Martechzy team","url":"https://martechzy.com"},"publisher":{"@type":"Organization","name":"Martechzy","url":"https://martechzy.com","logo":{"@type":"ImageObject","url":"https://blog.martechzy.com/assets/img/logo-mark.png"}}}
 </script>
 {%- else %}
 <script type="application/ld+json">
-{{ { "@context": "https://schema.org", "@type": "Blog", "name": site.title, "description": site.description, "url": "https://blog.martechzy.com/", "publisher": { "@type": "Organization", "name": "Martechzy", "url": "https://martechzy.com" } } | jsonify }}
+{"@context":"https://schema.org","@type":"Blog","name":{{ site.title | jsonify }},"description":{{ site.description | jsonify }},"url":"https://blog.martechzy.com/","publisher":{"@type":"Organization","name":"Martechzy","url":"https://martechzy.com"}}
 </script>
 {%- endif %}
